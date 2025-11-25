@@ -1,0 +1,14 @@
+dataset_path: ./data/gsm8k_test.jsonl
+output_dir: ./results/localized
+source_language: en
+target_languages:
+  - sw
+  - rw
+translator: hf_multi
+translator_models:
+  sw: Helsinki-NLP/opus-mt-en-swc
+  rw: Helsinki-NLP/opus-mt-en-rw
+batch_size: 4
+sleep_between_calls: 0.0
+max_records: null
+seed: 42
